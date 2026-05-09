@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WindProphet - Site Map</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https:// fonts.gstatic.com" crossorigin>
+    <link rel="styesheet" href="https://fonts.googIeapis.com/css2? DM+Sans:wght@300;400;500;600&family= Space+Mono&dispIay=swap">
+
+    <link rel="stylesheet" href="map.css">  
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="map.js"></script>
+    <a href="map.html" class="btn-teal">Get a forecast</a>
+    <a href="map.html" class="btn-dark">
+      <span class="dot"></span>
+      Try a forecast</a>
+</head>
+<body>
+    <aside class="sidebar">
+        <a href="index.html" class="sidebar-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 36" width="220" height="36" role="img" aria-label="WindProphet">
+                <title>WindProphet</title>
+                <g transform="translate(2, 2)">
+                  <line x1="16" y1="22" x2="16" y2="30" stroke="#1d262b" stroke-width="2.4" stroke-linecap="round"/>
+                  <circle cx="16" cy="16" r="2" fill="#1d262b"/>
+                  <g transform="rotate(15 16 16)">
+                    <path d="M 16 16 L 16 4" stroke="#1a6675" stroke-width="2.6" stroke-linecap="round"/>
+                    <path d="M 16 16 L 26.4 22" stroke="#1a6675" stroke-width="2.6" stroke-linecap="round"/>
+                    <path d="M 16 16 L 5.6 22" stroke="#1a6675" stroke-width="2.6" stroke-linecap="round"/>
+                  </g>
+                </g>
+                <text x="44" y="26" font-family="Cormorant Garamond, Georgia, serif" font-weight="500" font-size="24" fill="#1d262b" letter-spacing="-0.4">WindProphet</text>
+            </svg>
+        </a>
+        <nav class="sidebar-nav">
+          <a href="map.html" class="nav-item active">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C8.686 2 6 4.686 6 8c0 5.25 6 13 6 13s6-7.75 6-13c0-3.314-2.686-6-6-6z"/>
+              <circle cx="12" cy="8" r="2"/>
+            </svg>
+            Map
+          </a>
+          <a href="#" class="nav-item">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="3 17 8 12 13 14 21 6"/>
+              <polyline points="14 6 21 6 21 13"/>
+            </svg>
+            Forecasts
+          </a>
+          <a href="#" class="nav-item">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="18" rx="1"/>
+              <rect x="14" y="3" width="7" height="18" rx="1"/>
+            </svg>
+            Compare sites
+          </a>
+          <a href="#" class="nav-item">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+            </svg>
+            Turbine config
+          </a>
+          <a href="#" class="nav-item">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"/>
+              <ellipse cx="12" cy="12" rx="4" ry="9"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+            </svg>
+            Explainability
+          </a>
+          <a href="#" class="nav-item">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Reports
+          </a>
+          <a href="#" class="nav-item">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+            </svg>
+            Saved sites
+          </a>
+        </nav>
+        <div class="sidebar-account">
+          <p class="account-label">ACCOUNT</p>
+          <a href="#" class="nav-item">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+            Premium
+            <span class="badge-apply">Apply</span>
+          </a>
+          <a href="#" class="nav-item">
+            <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+            Settings
+          </a>
+        </div>
+      </aside>
+    
+      <div class="main-wrapper">
+        <header class="topbar">
+          <div class="topbar-left">
+            <h1 class="page-title">Site Map <span class="title-dot">·</span> Ghana</h1>
+            <p class="page-sub">Click anywhere to drop a pin · day-ahead forecast</p>
+          </div>
+          <div class="topbar-right">
+    
+            <div class="search-box">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9BB4BC" stroke-width="2" stroke-linecap="round">
+                <circle cx="11" cy="11" r="7"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input type="text" class="search-input" placeholder="Search site or coordinates…"/>
+            </div>
+            <button class="btn-new-site">+ New site</button>
+          </div>
+        </header>
+        <div class="content-row">
+          <div class="map-section">
+            <div class="map-tabs">
+              <button class="map-tab active" data-tab="wind">Wind speed</button>
+              <button class="map-tab" data-tab="capacity">Capacity factor</button>
+              <button class="map-tab" data-tab="roughness">Roughness</button>
+            </div>
+            <div id="leaflet-map"></div>
+          </div>
+          <aside class="right-panel">
+            <div class="panel-header">
+              <div>
+                <p class="panel-tag">SELECTED SITE</p>
+                <h2 class="site-name" id="siteName">Anloga, Volta</h2>
+                <p class="site-coords" id="siteCoords">5.7980°N · 0.8893°E</p>
+              </div>
+              <button class="bookmark-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9BB4BC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                </svg>
+              </button>
+            </div>
+            <div class="wind-card">
+              <p class="wind-card-label">MEAN WIND · 100M HUB</p>
+              <p class="wind-speed">
+                <span id="windSpeed">8.4</span>
+                <span class="wind-unit">m/s</span>
+              </p>
+              <p class="wind-class" id="windClass">Class 4 · excellent for 
+    utility-scale</p>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-box">
+                <p class="stat-box-label">CAPACITY FACTOR</p>
+                <p class="stat-box-val" id="capFactor">38%</p>
+              </div>
+              <div class="stat-box">
+                <p class="stat-box-label">AEP (2 MW)</p>
+                <p class="stat-box-val" id="aep">6.7 <span class="stat-unit-sm">GWh</span></p>
+              </div>
+              <div class="stat-box">
+                <p class="stat-box-label">WEIBULL K</p>
+                <p class="stat-box-val"id="weibullK">2.1</p>
+              </div>
+              <div class="stat-box">
+                <p class="stat-box-label">WEIBULL C</p>
+                <p class="stat-box-val" id="weibullC">9.5</p>
+              </div>
+            </div>
+            <div class="diurnal-section">
+              <div class="diurnal-header">
+                <p class="diurnal-title">Diurnal pattern</p>
+                <p class="diurnal-range">24H</p>
+              </div>
+              <div class="chart-wrap">
+                <svg id="diurnalChart" class="diurnal-chart" viewBox="0 0 320 90" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#3BBFBF" stop-opacity="0.18"/>
+                      <stop offset="100%" stop-color="#3BBFBF" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <path id="chartArea" fill="url(#chartGrad)"/>
+                  <path id="chartLine" fill="none" stroke="#3BBFBF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="chart-xaxis">
+                  <span>00</span><span>06</span><span>12</span><span>18</span><span>24</span>
+                </div>
+              </div>
+            </div>
+            <button class="btn-forecast-full">View full forecast →</button>
+          </aside>
+        </div>
+      </div>
+    </body>
+    </html>
+    
+</body>
+</html>
